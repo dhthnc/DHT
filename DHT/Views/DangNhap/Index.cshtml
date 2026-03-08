@@ -1,0 +1,43 @@
+﻿@{
+	Layout = "~/Views/Shared/_LoginLayout.cshtml";
+}
+
+<form method="post">
+
+	<input class="input"
+		   name="TenDangNhap"
+		   placeholder="Email hoặc số điện thoại"
+		   required>
+
+	<input class="input"
+		   type="password"
+		   name="MatKhau"
+		   placeholder="Mật khẩu"
+		   required>
+
+	<button class="btn-login">
+		Đăng nhập
+	</button>
+
+	<a class="forgot" href="#">
+		Quên mật khẩu?
+	</a>
+
+	<hr>
+
+	<button class="btn-create" type="button">
+		Tạo tài khoản mới
+	</button>
+
+	@if (ViewBag.Loi != null)
+	{
+		<p style="color:red;text-align:center;margin-top:10px;">
+			@ViewBag.Loi
+		</p>
+	}
+
+</form>
+
+<div style="text-align:center;margin-top:20px;font-size:14px;">
+	<b>Tạo Trang</b> dành cho người nổi tiếng, thương hiệu hoặc doanh nghiệp.
+</div>

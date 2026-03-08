@@ -1,0 +1,168 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>Facebook – đăng nhập</title>
+
+	<style>
+
+		* {
+			box-sizing: border-box;
+		}
+
+		body {
+			margin: 0;
+			background: #f0f2f5;
+			font-family: Helvetica, Arial, sans-serif;
+		}
+
+		.container {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			height: 100vh;
+			padding: 20px;
+		}
+
+		.left {
+			width: 500px;
+			margin-right: 80px;
+		}
+
+		.logo {
+			color: #1877f2;
+			font-size: 56px;
+			font-weight: bold;
+		}
+
+		.text {
+			font-size: 28px;
+			line-height: 32px;
+			margin-top: 10px;
+		}
+
+		.login-box {
+			background: white;
+			padding: 20px;
+			width: 396px;
+			border-radius: 8px;
+			box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+		}
+
+		.input {
+			width: 100%;
+			padding: 14px 16px;
+			margin-bottom: 12px;
+			border-radius: 6px;
+			border: 1px solid #ddd;
+			font-size: 17px;
+		}
+
+			.input:focus {
+				outline: none;
+				border: 1px solid #1877f2;
+				box-shadow: 0 0 0 2px #e7f3ff;
+			}
+
+		.btn-login {
+			width: 100%;
+			padding: 14px;
+			background: #1877f2;
+			color: white;
+			font-size: 20px;
+			border: none;
+			border-radius: 6px;
+			font-weight: bold;
+			cursor: pointer;
+		}
+
+			.btn-login:hover {
+				background: #166fe5;
+			}
+
+		.forgot {
+			display: block;
+			text-align: center;
+			margin-top: 12px;
+			color: #1877f2;
+			text-decoration: none;
+			font-size: 14px;
+		}
+
+			.forgot:hover {
+				text-decoration: underline;
+			}
+
+		hr {
+			margin: 20px 0;
+			border: none;
+			border-top: 1px solid #ddd;
+		}
+
+		.btn-create {
+			background: #42b72a;
+			color: white;
+			padding: 14px;
+			width: 60%;
+			margin: auto;
+			display: block;
+			border: none;
+			border-radius: 6px;
+			font-size: 17px;
+			font-weight: bold;
+			cursor: pointer;
+		}
+
+			.btn-create:hover {
+				background: #36a420;
+			}
+
+		@@media (max-width:900px) {
+
+			.container {
+				flex-direction: column;
+				height: auto;
+			}
+
+			.left {
+				text-align: center;
+				margin: 0 0 30px 0;
+			}
+
+			.login-box {
+				width: 100%;
+				max-width: 400px;
+			}
+		}
+
+	</style>
+
+</head>
+
+<body>
+
+	<div class="container">
+
+		<div class="left">
+
+			<div class="logo">facebook</div>
+
+			<div class="text">
+				Facebook giúp bạn kết nối và chia sẻ với mọi người trong cuộc sống của bạn.
+			</div>
+
+		</div>
+
+		<div class="login-box">
+
+			@RenderBody()
+
+		</div>
+
+	</div>
+
+</body>
+</html>
